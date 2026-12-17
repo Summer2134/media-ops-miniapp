@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>MediaOps AI Studio — Бесплатные ИИ и инструменты</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    :root {
+      --bg: #080a10;
+      --card: rgba(20, 24, 36, 0.86);
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #f3f6ff;
+      --muted: #8f9bb3;
+      --cyan: #00e5ff;
+      --violet: #8b5cf6;
+      --lime: #b8ff00;
+      --pink: #ff52a8;
+      --gold: #ffd166;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      padding: 14px 14px 92px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(0, 229, 255, 0.14), transparent 42%),
+        radial-gradient(circle at 88% 16%, rgba(139, 92, 246, 0.16), transparent 44%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, var(--cyan), var(--violet));
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      box-shadow: 0 0 22px rgba(0, 229, 255, 0.28);
+    }
+    .brand h1 { margin: 0; font-size: 17px; font-weight: 800; letter-spacing: -0.2px; }
+    .brand p { margin: 1px 0 0; font-size: 12px; color: var(--muted); }
+    .pro-pill {
+      background: linear-gradient(135deg, rgba(255, 209, 102, 0.18), rgba(255, 82, 168, 0.18));
+      border: 1px solid rgba(255, 209, 102, 0.45);
+      color: var(--gold);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .vip-banner {
+      background: linear-gradient(135deg, rgba(184, 255, 0, 0.12), rgba(0, 229, 255, 0.10));
+      border: 1px solid rgba(184, 255, 0, 0.34);
+      border-radius: 16px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      cursor: pointer;
+    }
+    .vip-banner strong { display: block; font-size: 13.5px; color: var(--lime); }
+    .vip-banner span { font-size: 12px; color: #cbd5e1; }
+    .vip-cta {
+      background: var(--lime);
+      color: #090c12;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 8px 11px;
+      border-radius: 11px;
+      white-space: nowrap;
+    }
+
+    .panel { display: none; animation: fadeIn 0.18s ease-out; }
+    .panel.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 15px;
+      backdrop-filter: blur(14px);
+      margin-bottom: 12px;
+    }
+    .card h2 { margin: 0 0 6px; font-size: 16px; font-weight: 800; }
+    .card .sub { margin: 0 0 12px; font-size: 13px; color: var(--muted); line-height: 1.4; }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 12px;
+    }
+    .chip {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 11px;
+      padding: 7px 10px;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+    .chip:active { transform: scale(0.97); }
+
+    .grid2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-bottom: 12px;
+    }
+    .style-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 11px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .style-card.selected {
+      border-color: var(--pink);
+      background: rgba(255, 82, 168, 0.14);
+    }
+    .style-card .ico { font-size: 20px; margin-bottom: 4px; display: block; }
+    .style-card b { font-size: 13px; display: block; }
+    .style-card small { font-size: 11px; color: var(--muted); }
+
+    textarea, input[type="url"] {
+      width: 100%;
+      background: rgba(8, 10, 16, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 13px;
+      color: var(--text);
+      font-size: 14px;
+      padding: 11px 12px;
+      outline: none;
+      font-family: inherit;
+      margin-bottom: 10px;
+    }
+    textarea:focus, input[type="url"]:focus { border-color: var(--cyan); }
+
+    .btn {
+      width: 100%;
+      border: none;
+      border-radius: 13px;
+      padding: 13px 14px;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+      color: #080a10;
+      background: linear-gradient(135deg, var(--cyan), #62f5ff);
+      box-shadow: 0 6px 20px rgba(0, 229, 255, 0.22);
+    }
+    .btn.violet { background: linear-gradient(135deg, var(--violet), #b794f4); color: #fff; box-shadow: 0 6px 20px rgba(139, 92, 246, 0.28); }
+    .btn.pink { background: linear-gradient(135deg, var(--pink), #ff85c0); color: #fff; box-shadow: 0 6px 20px rgba(255, 82, 168, 0.26); }
+    .btn.lime { background: linear-gradient(135deg, var(--lime), #d9ff66); color: #080a10; box-shadow: 0 6px 20px rgba(184, 255, 0, 0.22); }
+    .btn:active { transform: scale(0.985); }
+
+    .hub-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 12px;
+      border-radius: 13px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      margin-bottom: 8px;
+      cursor: pointer;
+    }
+    .hub-item b { font-size: 13.5px; display: block; }
+    .hub-item small { font-size: 11.5px; color: var(--muted); }
+    .hub-arrow { color: var(--cyan); font-weight: 800; font-size: 15px; }
+
+    .tabs {
+      position: fixed;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      background: rgba(14, 17, 26, 0.94);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      padding: 6px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+      backdrop-filter: blur(16px);
+      z-index: 20;
+    }
+    .tab {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      border-radius: 13px;
+      padding: 8px 4px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+    }
+    .tab span { font-size: 17px; }
+    .tab.active {
+      background: rgba(255, 255, 255, 0.10);
+      color: #fff;
+    }
+    .toast {
+      position: fixed;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(15, 23, 42, 0.96);
+      border: 1px solid var(--cyan);
+      color: #fff;
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      display: none;
+      z-index: 50;
+    }
+  </style>
+</head>
+<body>
+  <div id="toast" class="toast"></div>
+
+  <div class="header">
+    <div class="brand">
+      <div class="logo">⚡</div>
+      <div>
+        <h1>MediaOps Studio</h1>
+        <p id="userGreet">Бесплатные ИИ · 0₽ · без VPN</p>
+      </div>
+    </div>
+    <button class="pro-pill" onclick="openBot('free_ii_bez_vpn_bot', 'pro')">⭐️ PRO 50⭐</button>
+  </div>
+
+  <div class="vip-banner" onclick="openTg('https://t.me/addlist/wTZslXYnZCY0NWQy')">
+    <div>
+      <strong>🚀 ×2 ЛИМИТЫ БЕСПЛАТНО</strong>
+      <span>Добавь нашу папку (5 каналов) в 1 клик</span>
+    </div>
+    <div class="vip-cta">Забрать</div>
+  </div>
+
+  <!-- TAB 1: VIDEO SAVER -->
+  <section id="tab-saver" class="panel active">
+    <div class="card">
+      <h2>📥 Скачать видео без водяного знака</h2>
+      <p class="sub">TikTok, Instagram Reels, YouTube Shorts, VK Клипы и Pinterest — чистый MP4 за 2 секунды.</p>
+      <input id="saverUrl" type="url" placeholder="Вставь ссылку на видео (https://...)" />
+      <button class="btn" onclick="launchSaver()">⚡ Скачать чистый MP4</button>
+    </div>
+    <div class="card">
+      <h2>⭐️ Без ограничений</h2>
+      <p class="sub">15 видео/день бесплатно +30 за папку каналов, или <b>PRO на 30 дней за 50 Stars</b> (+75 видео/день, без ОП).</p>
+      <button class="btn violet" onclick="openBot('save_bez_znaka_bot')">Открыть @save_bez_znaka_bot</button>
+    </div>
+  </section>
+
+  <!-- TAB 2: AI CHAT -->
+  <section id="tab-ai" class="panel">
+    <div class="card">
+      <h2>🤖 Бесплатный ИИ без VPN</h2>
+      <p class="sub">Быстрый ИИ-помощник: учёба, тексты, код, переводы. Выбери шаблон или напиши свой запрос:</p>
+      <div class="chips">
+        <button class="chip" onclick="setAiPrompt('Объясни простыми словами и по пунктам: ')">📚 Учёба</button>
+        <button class="chip" onclick="setAiPrompt('Напиши вирусный короткий пост для Telegram на тему: ')">✍️ Пост</button>
+        <button class="chip" onclick="setAiPrompt('Найди ошибку и улучши этот код: ')">💻 Код</button>
+        <button class="chip" onclick="setAiPrompt('Переведи естественно на английский: ')">🌍 Перевод</button>
+      </div>
+      <textarea id="aiPrompt" rows="3" placeholder="Напиши свой вопрос нейросети..."></textarea>
+      <button class="btn violet" onclick="launchAi()">🚀 Отправить в ИИ-бота</button>
+    </div>
+  </section>
+
+  <!-- TAB 3: FLUX ART STUDIO -->
+  <section id="tab-art" class="panel">
+    <div class="card">
+      <h2>🎨 Нейросеть для фото (Flux 0₽)</h2>
+      <p class="sub">Выбери стиль и опиши идею на русском — получишь HD-картинку за 5 секунд:</p>
+      <div class="grid2">
+        <div class="style-card selected" data-style="realism" onclick="pickStyle(this)">
+          <span class="ico">📸</span><b>Реализм</b><small>8K фото, кино-свет</small>
+        </div>
+        <div class="style-card" data-style="anime" onclick="pickStyle(this)">
+          <span class="ico">👾</span><b>Аниме / Неон</b><small>Киберпанк арт</small>
+        </div>
+        <div class="style-card" data-style="avatar" onclick="pickStyle(this)">
+          <span class="ico">🛡</span><b>3D Аватарка</b><small>Для TG / Steam</small>
+        </div>
+        <div class="style-card" data-style="fantasy" onclick="pickStyle(this)">
+          <span class="ico">🌌</span><b>Фэнтези</b><small>Эпик-иллюстрация</small>
+        </div>
+      </div>
+      <textarea id="artPrompt" rows="2" placeholder="Напр.: киберпанк кот в неоновой Москве ночью"></textarea>
+      <button class="btn pink" onclick="launchArt()">✨ Сгенерировать картинку</button>
+    </div>
+  </section>
+
+  <!-- TAB 4: STEAM & GRID HUB -->
+  <section id="tab-hub" class="panel">
+    <div class="card">
+      <h2>🎁 Радар халявы Steam & Epic</h2>
+      <p class="sub">Все бесплатные раздачи Epic Games, топ скидок Steam в ₽ и мгновенный поиск цен.</p>
+      <button class="btn lime" onclick="openBot('steam_halyava_radar_bot')">🎁 Открыть радар халявы</button>
+    </div>
+    <div class="card">
+      <h2>🌐 Наша медиа-сетка (5 каналов)</h2>
+      <div class="hub-item" onclick="openTg('https://t.me/youhearIT')">
+        <div><b>🔥 Ты слышал?</b><small>Главные новости сети, ИИ, политики и РФ</small></div>
+        <span class="hub-arrow">→</span>
+      </div>
+      <div class="hub-item" onclick="openTg('https://t.me/live_moscowX')">
+        <div><b>⚡️ Внутри МКАД</b><small>Срочные новости Москвы, метро и Авито-угары</small></div>
+        <span class="hub-arrow">→</span>
+      </div>
+      <div class="hub-item" onclick="openTg('https://t.me/steamCRIT')">
+        <div><b>🎮 КРИТ | Игры и Steam</b><small>Релизы, раздачи Epic/Steam и GTA 6</small></div>
+        <span class="hub-arrow">→</span>
+      </div>
+      <div class="hub-item" onclick="openTg('https://t.me/cs2newsZ')">
+        <div><b>🎯 ФЛЕШКА | CS2</b><small>Турниры, решафлы, m0NESY, donk, ZywOo</small></div>
+        <span class="hub-arrow">→</span>
+      </div>
+      <div class="hub-item" onclick="openTg('https://t.me/dota2newsX')">
+        <div><b>🛡 АЕГИС | Dota 2</b><small>Патчи, имбы и про-сцена Dota 2</small></div>
+        <span class="hub-arrow">→</span>
+      </div>
+    </div>
+  </section>
+
+  <nav class="tabs">
+    <button class="tab active" data-target="tab-saver" onclick="switchTab(this)"><span>📥</span>Видео</button>
+    <button class="tab" data-target="tab-ai" onclick="switchTab(this)"><span>🤖</span>ИИ Чат</button>
+    <button class="tab" data-target="tab-art" onclick="switchTab(this)"><span>🎨</span>Фото</button>
+    <button class="tab" data-target="tab-hub" onclick="switchTab(this)"><span>🎁</span>Халява</button>
+  </nav>
+
+  <script>
+    const tg = window.Telegram && window.Telegram.WebApp;
+    let selectedStyle = "realism";
+
+    if (tg) {
+      tg.ready();
+      tg.expand();
+      if (tg.setHeaderColor) tg.setHeaderColor("#080a10");
+      if (tg.setBackgroundColor) tg.setBackgroundColor("#080a10");
+      const u = tg.initDataUnsafe && tg.initDataUnsafe.user;
+      if (u && u.first_name) {
+        document.getElementById("userGreet").textContent = `Привет, ${u.first_name}! · 0₽ · без VPN`;
+      }
+    }
+
+    function haptic() {
+      try { if (tg && tg.HapticFeedback) tg.HapticFeedback.impactOccurred("light"); } catch (_) {}
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.style.display = "block";
+      setTimeout(() => { t.style.display = "none"; }, 2200);
+    }
+
+    function switchTab(btn) {
+      haptic();
+      document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById(btn.dataset.target).classList.add("active");
+    }
+
+    function pickStyle(el) {
+      haptic();
+      document.querySelectorAll(".style-card").forEach(c => c.classList.remove("selected"));
+      el.classList.add("selected");
+      selectedStyle = el.dataset.style;
+    }
+
+    function setAiPrompt(prefix) {
+      haptic();
+      const box = document.getElementById("aiPrompt");
+      box.value = prefix;
+      box.focus();
+    }
+
+    function openTg(url) {
+      haptic();
+      if (tg && tg.openTelegramLink) tg.openTelegramLink(url);
+      else window.open(url, "_blank");
+    }
+
+    function openBot(username, startParam) {
+      const url = startParam ? `https://t.me/${username}?start=${encodeURIComponent(startParam)}` : `https://t.me/${username}`;
+      openTg(url);
+    }
+
+    function sendOrOpen(payloadObj, fallbackBot) {
+      haptic();
+      if (tg && tg.sendData) {
+        try {
+          tg.sendData(JSON.stringify(payloadObj));
+          return;
+        } catch (_) {}
+      }
+      if (navigator.clipboard && payloadObj.text) {
+        navigator.clipboard.writeText(payloadObj.text).catch(() => {});
+        showToast("Запрос скопирован — вставь в бота!");
+      }
+      setTimeout(() => openBot(fallbackBot), 350);
+    }
+
+    function launchSaver() {
+      const url = document.getElementById("saverUrl").value.trim();
+      if (!url || !url.startsWith("http")) {
+        showToast("Вставь ссылку на TikTok / Reels / Shorts!");
+        return;
+      }
+      sendOrOpen({ action: "saver", text: url }, "save_bez_znaka_bot");
+    }
+
+    function launchAi() {
+      const text = document.getElementById("aiPrompt").value.trim();
+      if (!text) {
+        showToast("Напиши вопрос для ИИ!");
+        return;
+      }
+      sendOrOpen({ action: "ai", text }, "free_ii_bez_vpn_bot");
+    }
+
+    function launchArt() {
+      const text = document.getElementById("artPrompt").value.trim();
+      if (!text) {
+        showToast("Опиши, что нарисовать!");
+        return;
+      }
+      sendOrOpen({ action: "art", style: selectedStyle, text }, "neiro_foto_free_bot");
+    }
+  </script>
+</body>
+</html>
