@@ -865,6 +865,8 @@
             <circle fill="currentColor" cx="17" cy="17" r=".6" />
           </svg>
         </a>
+        <h2 id="deals-title" hidden>Живые раздачи и скидки</h2>
+        <div class="card" id="deals-list" hidden></div>
         <h2>Наши каналы</h2>
         <div class="card" id="channels"></div>
       </section>
@@ -1184,6 +1186,47 @@
       document.addEventListener("focusout", () =>
         requestAnimationFrame(keyboardLayout),
       );
+      (async () => {
+        try {
+          const r = await fetch("./deals.json?t=" + Math.floor(Date.now() / 600000));
+          if (!r.ok) return;
+          const d = await r.json();
+          const box = $("#deals-list");
+          const h2 = $("#deals-title");
+          const addRow = (badgeText, badgeColor, titleText, subText, href) => {
+            if (typeof href !== "string" || !href.startsWith("https://")) return;
+            const a = document.createElement("a");
+            a.className = "row";
+            a.href = href;
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            const ic = document.createElement("span");
+            ic.className = "icon";
+            ic.style.setProperty("--t", badgeColor);
+            ic.style.fontSize = "11px";
+            ic.style.fontWeight = "800";
+            ic.textContent = badgeText;
+            const div = document.createElement("div");
+            div.textContent = titleText;
+            const sm = document.createElement("small");
+            sm.textContent = subText;
+            div.appendChild(sm);
+            a.append(ic, div);
+            box.appendChild(a);
+          };
+          for (const g of d.epic || []) {
+            addRow("0₽", "#5ce68a", g.title, "Epic Games · Бесплатно" + (g.until ? " до " + g.until : ""), g.url);
+          }
+          for (const s of (d.steam || []).slice(0, 5)) {
+            addRow("-" + s.discount + "%", "#86baff", s.name, s.final_rub + " ₽ вместо " + s.orig_rub + " ₽ · Steam", s.url);
+          }
+          if (box.children.length) {
+            if (d.updated_msk) h2.textContent = "Раздачи и скидки · " + d.updated_msk;
+            h2.hidden = false;
+            box.hidden = false;
+          }
+        } catch {}
+      })();
       safe(() => tg?.ready());
       safe(() => tg?.expand());
       if (inside && tg.isVersionAtLeast?.("6.9"))

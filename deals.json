@@ -1,0 +1,47 @@
+{
+  "updated_msk": "18.12 01:50 МСК",
+  "epic": [
+    {
+      "title": "My Time at Sandrock",
+      "url": "https://store.epicgames.com/ru/p/my-time-at-sandrock",
+      "until": "2026-12-18"
+    }
+  ],
+  "steam": [
+    {
+      "name": "Sons Of The Forest",
+      "discount": 73,
+      "final_rub": 297,
+      "orig_rub": 1100,
+      "url": "https://store.steampowered.com/app/1326470/"
+    },
+    {
+      "name": "ARC Raiders",
+      "discount": 50,
+      "final_rub": 1610,
+      "orig_rub": 3220,
+      "url": "https://store.steampowered.com/app/1808500/"
+    },
+    {
+      "name": "Gothic 1 Remake",
+      "discount": 40,
+      "final_rub": 1619,
+      "orig_rub": 2699,
+      "url": "https://store.steampowered.com/app/1297900/"
+    },
+    {
+      "name": "ELDEN RING",
+      "discount": 35,
+      "final_rub": 2339,
+      "orig_rub": 3599,
+      "url": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "discount": 35,
+      "final_rub": 1299,
+      "orig_rub": 1999,
+      "url": "https://store.steampowered.com/app/1086940/"
+    }
+  ]
+}
