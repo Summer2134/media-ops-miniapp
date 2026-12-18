@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520">
+<defs>
+<linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#ecffba"/><stop offset=".18" stop-color="#baff0d"/><stop offset=".42" stop-color="#82bd00"/><stop offset=".65" stop-color="#ceff42"/><stop offset="1" stop-color="#5ca800"/></linearGradient>
+<linearGradient id="side" x2=".85" y2=".46"><stop stop-color="#314314"/><stop offset=".35" stop-color="#0e1c0c"/><stop offset=".68" stop-color="#769e16"/><stop offset=".78" stop-color="#2a4000"/><stop offset="1" stop-color="#aeff00"/></linearGradient>
+<linearGradient id="rim" x2=".35" y2="1"><stop stop-color="#eaffaf"/><stop offset=".42" stop-color="#97d500"/><stop offset=".75" stop-color="#23390c"/><stop offset="1" stop-color="#c5ff00"/></linearGradient>
+<radialGradient id="a"><stop stop-color="#9fee00" stop-opacity=".2"/><stop offset="1" stop-color="#75f000" stop-opacity="0"/></radialGradient>
+<g id="mark"><path d="M-80 -59 H-46 Q-33 -59 -28 -47 L16 53 Q-9 75 -24 51Z"/><path d="M-23 53 Q-17 58 -10 42 L29 -45 Q35 -59 47 -59 H82 L27 49 Q21 62 8 62 H-5 Q-17 62 -23 53Z"/></g>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#bcc8bc" stroke-opacity=".14"/></pattern>
+<radialGradient id="fade"><stop stop-color="white"/><stop offset="1"/></radialGradient><mask id="m"><ellipse cx="320" cy="260" rx="320" ry="260" fill="url(#fade)"/></mask>
+</defs>
+<ellipse cx="327" cy="275" rx="312" ry="242" fill="url(#a)"/>
+<path fill="url(#grid)" mask="url(#m)" d="M0 0H640V520H0z"/>
+<g fill="none" transform="rotate(-23 320 260)" stroke="#bdfa47">
+<ellipse cx="320" cy="260" rx="322" ry="135" opacity=".24"/>
+<ellipse cx="320" cy="260" rx="312" ry="122" opacity=".44" stroke-dasharray="2 7"/>
+<ellipse cx="320" cy="260" rx="304" ry="180" opacity=".18"/>
+</g>
+<path d="M110 100h14m-7 -7v14M516 403h14m-7 -7v14M92 356h12m-6 -6v12M532 68h12m-6 -6v12" stroke="#b4c4a0"/>
+<g transform="translate(300 238) rotate(-10) skewX(-5) scale(2.42 2.45)"><use href="#mark" x="18.72" y="22.80" fill="url(#side)" stroke="url(#rim)" stroke-width="0.55"/><use href="#mark" x="17.94" y="21.85" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="17.16" y="20.90" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="16.38" y="19.95" fill="url(#side)" stroke="url(#rim)" stroke-width="0.55"/><use href="#mark" x="15.60" y="19.00" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="14.82" y="18.05" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="14.04" y="17.10" fill="url(#side)" stroke="url(#rim)" stroke-width="0.55"/><use href="#mark" x="13.26" y="16.15" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="12.48" y="15.20" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="11.70" y="14.25" fill="url(#side)" stroke="url(#rim)" stroke-width="0.55"/><use href="#mark" x="10.92" y="13.30" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="10.14" y="12.35" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="9.36" y="11.40" fill="url(#side)" stroke="url(#rim)" stroke-width="0.55"/><use href="#mark" x="8.58" y="10.45" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="7.80" y="9.50" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="7.02" y="8.55" fill="url(#side)" stroke="url(#rim)" stroke-width="0.55"/><use href="#mark" x="6.24" y="7.60" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="5.46" y="6.65" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="4.68" y="5.70" fill="url(#side)" stroke="url(#rim)" stroke-width="0.55"/><use href="#mark" x="3.90" y="4.75" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="3.12" y="3.80" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="2.34" y="2.85" fill="url(#side)" stroke="url(#rim)" stroke-width="0.55"/><use href="#mark" x="1.56" y="1.90" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" x="0.78" y="0.95" fill="url(#side)" stroke="url(#rim)" stroke-width="0.12"/><use href="#mark" fill="url(#glass)" stroke="#ecffb6" stroke-width=".8"/>
+<path d="M-23 53 Q-17 58 -10 42 L29 -45 Q35 -59 47 -59 H82 L27 49 Q21 62 8 62 H-5 Q-17 62 -23 53Z" fill="url(#glass)" stroke="#e5ff80" stroke-width=".8"/>
+<path d="M-79 -58H-46Q-34 -58 -29 -47L-5 8L-11 38Z" fill="white" opacity=".11"/>
+</g>
+<path d="M24 386C55 460 219 446 373 384S637 198 616 134" stroke="#dfff72" opacity=".67" fill="none"/>
+<g fill="#c6ff29"><circle cx="373" cy="384" r="4"/><circle cx="214" cy="126" r="3"/><circle cx="616" cy="134" r="4"/></g>
+</svg>
