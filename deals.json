@@ -1,26 +1,26 @@
 {
-  "updated_msk": "18.12 15:36 МСК",
+  "updated_msk": "19.12 00:54 МСК",
   "epic": [
     {
-      "title": "My Time at Sandrock",
-      "url": "https://store.epicgames.com/ru/p/my-time-at-sandrock",
-      "until": "2026-12-18"
+      "title": "PlateUp!",
+      "url": "https://store.epicgames.com/ru/p/plateup-a99631",
+      "until": "2026-12-19"
     }
   ],
   "steam": [
-    {
-      "name": "Slime Rancher",
-      "discount": 90,
-      "final_rub": 79,
-      "orig_rub": 799,
-      "url": "https://store.steampowered.com/app/433340/"
-    },
     {
       "name": "Detroit: Become Human",
       "discount": 90,
       "final_rub": 299,
       "orig_rub": 2999,
       "url": "https://store.steampowered.com/app/1222140/"
+    },
+    {
+      "name": "Warhammer 40,000: Space Marine 2",
+      "discount": 76,
+      "final_rub": 767,
+      "orig_rub": 3199,
+      "url": "https://store.steampowered.com/app/2183900/"
     },
     {
       "name": "Sons Of The Forest",
@@ -37,18 +37,18 @@
       "url": "https://store.steampowered.com/app/1144200/"
     },
     {
-      "name": "Stardew Valley",
-      "discount": 40,
-      "final_rub": 179,
-      "orig_rub": 299,
-      "url": "https://store.steampowered.com/app/413150/"
-    },
-    {
       "name": "ELDEN RING",
       "discount": 35,
       "final_rub": 2339,
       "orig_rub": 3599,
       "url": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "discount": 35,
+      "final_rub": 1299,
+      "orig_rub": 1999,
+      "url": "https://store.steampowered.com/app/1086940/"
     }
   ]
 }
