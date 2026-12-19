@@ -1,5 +1,5 @@
 {
-  "updated_msk": "19.12 00:54 МСК",
+  "updated_msk": "19.12 08:03 МСК",
   "epic": [
     {
       "title": "PlateUp!",
@@ -16,13 +16,6 @@
       "url": "https://store.steampowered.com/app/1222140/"
     },
     {
-      "name": "Warhammer 40,000: Space Marine 2",
-      "discount": 76,
-      "final_rub": 767,
-      "orig_rub": 3199,
-      "url": "https://store.steampowered.com/app/2183900/"
-    },
-    {
       "name": "Sons Of The Forest",
       "discount": 73,
       "final_rub": 297,
@@ -35,6 +28,13 @@
       "final_rub": 896,
       "orig_rub": 2240,
       "url": "https://store.steampowered.com/app/1144200/"
+    },
+    {
+      "name": "Stardew Valley",
+      "discount": 40,
+      "final_rub": 179,
+      "orig_rub": 299,
+      "url": "https://store.steampowered.com/app/413150/"
     },
     {
       "name": "ELDEN RING",
