@@ -1,5 +1,5 @@
 {
-  "updated_msk": "19.12 08:03 МСК",
+  "updated_msk": "19.12 14:57 МСК",
   "epic": [
     {
       "title": "PlateUp!",
@@ -14,6 +14,13 @@
       "final_rub": 299,
       "orig_rub": 2999,
       "url": "https://store.steampowered.com/app/1222140/"
+    },
+    {
+      "name": "Warhammer 40,000: Space Marine 2",
+      "discount": 76,
+      "final_rub": 767,
+      "orig_rub": 3199,
+      "url": "https://store.steampowered.com/app/2183900/"
     },
     {
       "name": "Sons Of The Forest",
@@ -42,13 +49,6 @@
       "final_rub": 2339,
       "orig_rub": 3599,
       "url": "https://store.steampowered.com/app/1245620/"
-    },
-    {
-      "name": "Baldur's Gate 3",
-      "discount": 35,
-      "final_rub": 1299,
-      "orig_rub": 1999,
-      "url": "https://store.steampowered.com/app/1086940/"
     }
   ]
 }
