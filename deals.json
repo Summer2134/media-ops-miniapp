@@ -1,10 +1,10 @@
 {
-  "updated_msk": "19.12 14:57 МСК",
+  "updated_msk": "19.12 19:58 МСК",
   "epic": [
     {
-      "title": "PlateUp!",
-      "url": "https://store.epicgames.com/ru/p/plateup-a99631",
-      "until": "2026-12-19"
+      "title": "1000xRESIST",
+      "url": "https://store.epicgames.com/ru/p/1000xresist-fd0537",
+      "until": "2026-12-20"
     }
   ],
   "steam": [
@@ -37,11 +37,11 @@
       "url": "https://store.steampowered.com/app/1144200/"
     },
     {
-      "name": "Stardew Valley",
-      "discount": 40,
-      "final_rub": 179,
-      "orig_rub": 299,
-      "url": "https://store.steampowered.com/app/413150/"
+      "name": "Rust",
+      "discount": 50,
+      "final_rub": 849,
+      "orig_rub": 1699,
+      "url": "https://store.steampowered.com/app/252490/"
     },
     {
       "name": "ELDEN RING",
