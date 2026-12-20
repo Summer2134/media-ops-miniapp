@@ -1,10 +1,10 @@
 {
-  "updated_msk": "20.12 15:05 МСК",
+  "updated_msk": "20.12 20:16 МСК",
   "epic": [
     {
-      "title": "1000xRESIST",
-      "url": "https://store.epicgames.com/ru/p/1000xresist-fd0537",
-      "until": "2026-12-20"
+      "title": "Graveyard Keeper",
+      "url": "https://store.epicgames.com/ru/p/graveyard-keeper-fa5116",
+      "until": "2026-12-21"
     }
   ],
   "steam": [
@@ -23,13 +23,6 @@
       "url": "https://store.steampowered.com/app/361420/"
     },
     {
-      "name": "ICARUS",
-      "discount": 90,
-      "final_rub": 140,
-      "orig_rub": 1400,
-      "url": "https://store.steampowered.com/app/1149460/"
-    },
-    {
       "name": "Warhammer 40,000: Space Marine 2",
       "discount": 76,
       "final_rub": 767,
@@ -42,6 +35,13 @@
       "final_rub": 297,
       "orig_rub": 1100,
       "url": "https://store.steampowered.com/app/1326470/"
+    },
+    {
+      "name": "Rust",
+      "discount": 50,
+      "final_rub": 849,
+      "orig_rub": 1699,
+      "url": "https://store.steampowered.com/app/252490/"
     },
     {
       "name": "ELDEN RING",
