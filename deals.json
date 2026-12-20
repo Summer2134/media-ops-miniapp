@@ -1,5 +1,5 @@
 {
-  "updated_msk": "20.12 07:53 МСК",
+  "updated_msk": "20.12 15:05 МСК",
   "epic": [
     {
       "title": "1000xRESIST",
@@ -16,6 +16,20 @@
       "url": "https://store.steampowered.com/app/1222140/"
     },
     {
+      "name": "ASTRONEER",
+      "discount": 90,
+      "final_rub": 110,
+      "orig_rub": 1100,
+      "url": "https://store.steampowered.com/app/361420/"
+    },
+    {
+      "name": "ICARUS",
+      "discount": 90,
+      "final_rub": 140,
+      "orig_rub": 1400,
+      "url": "https://store.steampowered.com/app/1149460/"
+    },
+    {
       "name": "Warhammer 40,000: Space Marine 2",
       "discount": 76,
       "final_rub": 767,
@@ -28,20 +42,6 @@
       "final_rub": 297,
       "orig_rub": 1100,
       "url": "https://store.steampowered.com/app/1326470/"
-    },
-    {
-      "name": "Ready or Not",
-      "discount": 60,
-      "final_rub": 896,
-      "orig_rub": 2240,
-      "url": "https://store.steampowered.com/app/1144200/"
-    },
-    {
-      "name": "Stardew Valley",
-      "discount": 40,
-      "final_rub": 179,
-      "orig_rub": 299,
-      "url": "https://store.steampowered.com/app/413150/"
     },
     {
       "name": "ELDEN RING",
