@@ -1,5 +1,5 @@
 {
-  "updated_msk": "21.12 00:31 МСК",
+  "updated_msk": "21.12 08:29 МСК",
   "epic": [
     {
       "title": "Graveyard Keeper",
@@ -44,11 +44,11 @@
       "url": "https://store.steampowered.com/app/1144200/"
     },
     {
-      "name": "ELDEN RING",
-      "discount": 35,
-      "final_rub": 2339,
-      "orig_rub": 3599,
-      "url": "https://store.steampowered.com/app/1245620/"
+      "name": "Stardew Valley",
+      "discount": 40,
+      "final_rub": 179,
+      "orig_rub": 299,
+      "url": "https://store.steampowered.com/app/413150/"
     }
   ]
 }
