@@ -1,5 +1,5 @@
 {
-  "updated_msk": "21.12 08:29 МСК",
+  "updated_msk": "21.12 18:03 МСК",
   "epic": [
     {
       "title": "Graveyard Keeper",
@@ -8,13 +8,6 @@
     }
   ],
   "steam": [
-    {
-      "name": "ICARUS",
-      "discount": 90,
-      "final_rub": 140,
-      "orig_rub": 1400,
-      "url": "https://store.steampowered.com/app/1149460/"
-    },
     {
       "name": "Detroit: Become Human",
       "discount": 90,
@@ -42,6 +35,13 @@
       "final_rub": 896,
       "orig_rub": 2240,
       "url": "https://store.steampowered.com/app/1144200/"
+    },
+    {
+      "name": "Rust",
+      "discount": 50,
+      "final_rub": 849,
+      "orig_rub": 1699,
+      "url": "https://store.steampowered.com/app/252490/"
     },
     {
       "name": "Stardew Valley",
