@@ -1,6 +1,12 @@
 {
-  "updated_msk": "22.12 16:54 МСК",
-  "epic": [],
+  "updated_msk": "23.12 01:59 МСК",
+  "epic": [
+    {
+      "title": "Dungeon Clawler",
+      "url": "https://store.epicgames.com/ru/p/dungeon-clawler-e9f16f",
+      "until": "2026-12-23"
+    }
+  ],
   "steam": [
     {
       "name": "ICARUS",
@@ -8,13 +14,6 @@
       "final_rub": 140,
       "orig_rub": 1400,
       "url": "https://store.steampowered.com/app/1149460/"
-    },
-    {
-      "name": "Detroit: Become Human",
-      "discount": 90,
-      "final_rub": 299,
-      "orig_rub": 2999,
-      "url": "https://store.steampowered.com/app/1222140/"
     },
     {
       "name": "Warhammer 40,000: Space Marine 2",
@@ -29,6 +28,13 @@
       "final_rub": 297,
       "orig_rub": 1100,
       "url": "https://store.steampowered.com/app/1326470/"
+    },
+    {
+      "name": "ARC Raiders",
+      "discount": 50,
+      "final_rub": 1610,
+      "orig_rub": 3220,
+      "url": "https://store.steampowered.com/app/1808500/"
     },
     {
       "name": "Rust",
