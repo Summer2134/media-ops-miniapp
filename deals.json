@@ -1,5 +1,5 @@
 {
-  "updated_msk": "22.12 03:28 МСК",
+  "updated_msk": "22.12 16:54 МСК",
   "epic": [],
   "steam": [
     {
@@ -38,11 +38,11 @@
       "url": "https://store.steampowered.com/app/252490/"
     },
     {
-      "name": "Stardew Valley",
-      "discount": 40,
-      "final_rub": 179,
-      "orig_rub": 299,
-      "url": "https://store.steampowered.com/app/413150/"
+      "name": "ELDEN RING",
+      "discount": 35,
+      "final_rub": 2339,
+      "orig_rub": 3599,
+      "url": "https://store.steampowered.com/app/1245620/"
     }
   ]
 }
