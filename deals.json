@@ -1,5 +1,5 @@
 {
-  "updated_msk": "23.12 01:59 МСК",
+  "updated_msk": "23.12 08:54 МСК",
   "epic": [
     {
       "title": "Dungeon Clawler",
@@ -30,11 +30,11 @@
       "url": "https://store.steampowered.com/app/1326470/"
     },
     {
-      "name": "ARC Raiders",
-      "discount": 50,
-      "final_rub": 1610,
-      "orig_rub": 3220,
-      "url": "https://store.steampowered.com/app/1808500/"
+      "name": "Ready or Not",
+      "discount": 60,
+      "final_rub": 896,
+      "orig_rub": 2240,
+      "url": "https://store.steampowered.com/app/1144200/"
     },
     {
       "name": "Rust",
@@ -44,11 +44,11 @@
       "url": "https://store.steampowered.com/app/252490/"
     },
     {
-      "name": "ELDEN RING",
-      "discount": 35,
-      "final_rub": 2339,
-      "orig_rub": 3599,
-      "url": "https://store.steampowered.com/app/1245620/"
+      "name": "Stardew Valley",
+      "discount": 40,
+      "final_rub": 179,
+      "orig_rub": 299,
+      "url": "https://store.steampowered.com/app/413150/"
     }
   ]
 }
