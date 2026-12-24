@@ -1,10 +1,10 @@
 {
-  "updated_msk": "24.12 16:45 МСК",
+  "updated_msk": "25.12 01:49 МСК",
   "epic": [
     {
-      "title": "Fortune Seller",
-      "url": "https://store.epicgames.com/ru/p/fortune-seller-218103",
-      "until": "2026-12-24"
+      "title": "Sea of Stars: Sunset Edition",
+      "url": "https://store.epicgames.com/ru/p/sea-of-stars-sunset-edition-c9cf97",
+      "until": "2026-12-25"
     }
   ],
   "steam": [
@@ -30,18 +30,18 @@
       "url": "https://store.steampowered.com/app/1326470/"
     },
     {
+      "name": "Ready or Not",
+      "discount": 60,
+      "final_rub": 896,
+      "orig_rub": 2240,
+      "url": "https://store.steampowered.com/app/1144200/"
+    },
+    {
       "name": "Rust",
       "discount": 50,
       "final_rub": 849,
       "orig_rub": 1699,
       "url": "https://store.steampowered.com/app/252490/"
-    },
-    {
-      "name": "Baldur's Gate 3",
-      "discount": 35,
-      "final_rub": 1299,
-      "orig_rub": 1999,
-      "url": "https://store.steampowered.com/app/1086940/"
     },
     {
       "name": "ELDEN RING",
