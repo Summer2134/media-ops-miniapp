@@ -1,5 +1,5 @@
 {
-  "updated_msk": "24.12 01:53 МСК",
+  "updated_msk": "24.12 08:58 МСК",
   "epic": [
     {
       "title": "Fortune Seller",
@@ -16,13 +16,6 @@
       "url": "https://store.steampowered.com/app/1149460/"
     },
     {
-      "name": "Detroit: Become Human",
-      "discount": 90,
-      "final_rub": 299,
-      "orig_rub": 2999,
-      "url": "https://store.steampowered.com/app/1222140/"
-    },
-    {
       "name": "Warhammer 40,000: Space Marine 2",
       "discount": 76,
       "final_rub": 767,
@@ -37,18 +30,25 @@
       "url": "https://store.steampowered.com/app/1326470/"
     },
     {
-      "name": "Ready or Not",
-      "discount": 60,
-      "final_rub": 896,
-      "orig_rub": 2240,
-      "url": "https://store.steampowered.com/app/1144200/"
-    },
-    {
       "name": "Rust",
       "discount": 50,
       "final_rub": 849,
       "orig_rub": 1699,
       "url": "https://store.steampowered.com/app/252490/"
+    },
+    {
+      "name": "Stardew Valley",
+      "discount": 40,
+      "final_rub": 179,
+      "orig_rub": 299,
+      "url": "https://store.steampowered.com/app/413150/"
+    },
+    {
+      "name": "ELDEN RING",
+      "discount": 35,
+      "final_rub": 2339,
+      "orig_rub": 3599,
+      "url": "https://store.steampowered.com/app/1245620/"
     }
   ]
 }
