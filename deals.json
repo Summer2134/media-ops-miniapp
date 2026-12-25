@@ -1,12 +1,6 @@
 {
-  "updated_msk": "25.12 16:38 МСК",
-  "epic": [
-    {
-      "title": "Sea of Stars: Sunset Edition",
-      "url": "https://store.epicgames.com/ru/p/sea-of-stars-sunset-edition-c9cf97",
-      "until": "2026-12-25"
-    }
-  ],
+  "updated_msk": "26.12 01:48 МСК",
+  "epic": [],
   "steam": [
     {
       "name": "Warhammer 40,000: Space Marine 2",
@@ -21,6 +15,13 @@
       "final_rub": 297,
       "orig_rub": 1100,
       "url": "https://store.steampowered.com/app/1326470/"
+    },
+    {
+      "name": "Ready or Not",
+      "discount": 60,
+      "final_rub": 896,
+      "orig_rub": 2240,
+      "url": "https://store.steampowered.com/app/1144200/"
     },
     {
       "name": "Rust",
