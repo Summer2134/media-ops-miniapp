@@ -1,5 +1,5 @@
 {
-  "updated_msk": "25.12 08:53 МСК",
+  "updated_msk": "25.12 16:38 МСК",
   "epic": [
     {
       "title": "Sea of Stars: Sunset Edition",
@@ -23,13 +23,6 @@
       "url": "https://store.steampowered.com/app/1326470/"
     },
     {
-      "name": "Ready or Not",
-      "discount": 60,
-      "final_rub": 896,
-      "orig_rub": 2240,
-      "url": "https://store.steampowered.com/app/1144200/"
-    },
-    {
       "name": "Rust",
       "discount": 50,
       "final_rub": 849,
@@ -37,11 +30,11 @@
       "url": "https://store.steampowered.com/app/252490/"
     },
     {
-      "name": "Stardew Valley",
-      "discount": 40,
-      "final_rub": 179,
-      "orig_rub": 299,
-      "url": "https://store.steampowered.com/app/413150/"
+      "name": "ELDEN RING",
+      "discount": 35,
+      "final_rub": 2339,
+      "orig_rub": 3599,
+      "url": "https://store.steampowered.com/app/1245620/"
     },
     {
       "name": "Baldur's Gate 3",
