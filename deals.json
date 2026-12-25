@@ -1,5 +1,5 @@
 {
-  "updated_msk": "25.12 01:49 МСК",
+  "updated_msk": "25.12 08:53 МСК",
   "epic": [
     {
       "title": "Sea of Stars: Sunset Edition",
@@ -8,13 +8,6 @@
     }
   ],
   "steam": [
-    {
-      "name": "ICARUS",
-      "discount": 90,
-      "final_rub": 140,
-      "orig_rub": 1400,
-      "url": "https://store.steampowered.com/app/1149460/"
-    },
     {
       "name": "Warhammer 40,000: Space Marine 2",
       "discount": 76,
@@ -44,11 +37,18 @@
       "url": "https://store.steampowered.com/app/252490/"
     },
     {
-      "name": "ELDEN RING",
+      "name": "Stardew Valley",
+      "discount": 40,
+      "final_rub": 179,
+      "orig_rub": 299,
+      "url": "https://store.steampowered.com/app/413150/"
+    },
+    {
+      "name": "Baldur's Gate 3",
       "discount": 35,
-      "final_rub": 2339,
-      "orig_rub": 3599,
-      "url": "https://store.steampowered.com/app/1245620/"
+      "final_rub": 1299,
+      "orig_rub": 1999,
+      "url": "https://store.steampowered.com/app/1086940/"
     }
   ]
 }
