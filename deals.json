@@ -1,6 +1,12 @@
 {
-  "updated_msk": "26.12 15:55 МСК",
-  "epic": [],
+  "updated_msk": "27.12 00:45 МСК",
+  "epic": [
+    {
+      "title": "UNBEATABLE",
+      "url": "https://store.epicgames.com/ru/p/unbeatable-e0ea49",
+      "until": "2026-12-27"
+    }
+  ],
   "steam": [
     {
       "name": "Warhammer 40,000: Space Marine 2",
