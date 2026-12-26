@@ -1,5 +1,5 @@
 {
-  "updated_msk": "26.12 08:46 МСК",
+  "updated_msk": "26.12 15:55 МСК",
   "epic": [],
   "steam": [
     {
@@ -31,18 +31,18 @@
       "url": "https://store.steampowered.com/app/252490/"
     },
     {
-      "name": "ELDEN RING",
-      "discount": 35,
-      "final_rub": 2339,
-      "orig_rub": 3599,
-      "url": "https://store.steampowered.com/app/1245620/"
-    },
-    {
       "name": "Baldur's Gate 3",
       "discount": 35,
       "final_rub": 1299,
       "orig_rub": 1999,
       "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "name": "ELDEN RING",
+      "discount": 35,
+      "final_rub": 2339,
+      "orig_rub": 3599,
+      "url": "https://store.steampowered.com/app/1245620/"
     }
   ]
 }
