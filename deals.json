@@ -1,5 +1,5 @@
 {
-  "updated_msk": "27.12 08:37 МСК",
+  "updated_msk": "27.12 16:07 МСК",
   "epic": [
     {
       "title": "UNBEATABLE",
@@ -8,6 +8,13 @@
     }
   ],
   "steam": [
+    {
+      "name": "ICARUS",
+      "discount": 90,
+      "final_rub": 140,
+      "orig_rub": 1400,
+      "url": "https://store.steampowered.com/app/1149460/"
+    },
     {
       "name": "Warhammer 40,000: Space Marine 2",
       "discount": 76,
@@ -23,6 +30,13 @@
       "url": "https://store.steampowered.com/app/1326470/"
     },
     {
+      "name": "Ready or Not",
+      "discount": 60,
+      "final_rub": 896,
+      "orig_rub": 2240,
+      "url": "https://store.steampowered.com/app/1144200/"
+    },
+    {
       "name": "Rust",
       "discount": 50,
       "final_rub": 849,
@@ -35,13 +49,6 @@
       "final_rub": 1299,
       "orig_rub": 1999,
       "url": "https://store.steampowered.com/app/1086940/"
-    },
-    {
-      "name": "ELDEN RING",
-      "discount": 35,
-      "final_rub": 2339,
-      "orig_rub": 3599,
-      "url": "https://store.steampowered.com/app/1245620/"
     }
   ]
 }
