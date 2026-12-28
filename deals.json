@@ -1,5 +1,5 @@
 {
-  "updated_msk": "28.12 01:11 МСК",
+  "updated_msk": "28.12 09:15 МСК",
   "epic": [
     {
       "title": "Monument Valley 3",
@@ -30,18 +30,18 @@
       "url": "https://store.steampowered.com/app/1326470/"
     },
     {
+      "name": "Ready or Not",
+      "discount": 60,
+      "final_rub": 896,
+      "orig_rub": 2240,
+      "url": "https://store.steampowered.com/app/1144200/"
+    },
+    {
       "name": "Rust",
       "discount": 50,
       "final_rub": 849,
       "orig_rub": 1699,
       "url": "https://store.steampowered.com/app/252490/"
-    },
-    {
-      "name": "Baldur's Gate 3",
-      "discount": 35,
-      "final_rub": 1299,
-      "orig_rub": 1999,
-      "url": "https://store.steampowered.com/app/1086940/"
     },
     {
       "name": "ELDEN RING",
