@@ -1,20 +1,7 @@
 {
-  "updated_msk": "28.12 09:15 МСК",
-  "epic": [
-    {
-      "title": "Monument Valley 3",
-      "url": "https://store.epicgames.com/ru/p/monument-valley-3-e8f642",
-      "until": "2026-12-28"
-    }
-  ],
+  "updated_msk": "29.12 01:22 МСК",
+  "epic": [],
   "steam": [
-    {
-      "name": "ICARUS",
-      "discount": 90,
-      "final_rub": 140,
-      "orig_rub": 1400,
-      "url": "https://store.steampowered.com/app/1149460/"
-    },
     {
       "name": "Warhammer 40,000: Space Marine 2",
       "discount": 76,
@@ -49,6 +36,13 @@
       "final_rub": 2339,
       "orig_rub": 3599,
       "url": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "discount": 35,
+      "final_rub": 1299,
+      "orig_rub": 1999,
+      "url": "https://store.steampowered.com/app/1086940/"
     }
   ]
 }
