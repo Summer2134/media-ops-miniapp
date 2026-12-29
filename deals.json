@@ -1,5 +1,5 @@
 {
-  "updated_msk": "29.12 09:59 МСК",
+  "updated_msk": "29.12 22:54 МСК",
   "epic": [],
   "steam": [
     {
@@ -17,18 +17,18 @@
       "url": "https://store.steampowered.com/app/1326470/"
     },
     {
+      "name": "Ready or Not",
+      "discount": 60,
+      "final_rub": 896,
+      "orig_rub": 2240,
+      "url": "https://store.steampowered.com/app/1144200/"
+    },
+    {
       "name": "Rust",
       "discount": 50,
       "final_rub": 849,
       "orig_rub": 1699,
       "url": "https://store.steampowered.com/app/252490/"
-    },
-    {
-      "name": "ARC Raiders",
-      "discount": 50,
-      "final_rub": 1610,
-      "orig_rub": 3220,
-      "url": "https://store.steampowered.com/app/1808500/"
     },
     {
       "name": "Baldur's Gate 3",
