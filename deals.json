@@ -1,6 +1,12 @@
 {
-  "updated_msk": "30.12 17:17 МСК",
-  "epic": [],
+  "updated_msk": "31.12 02:35 МСК",
+  "epic": [
+    {
+      "title": "Another Crab's Treasure",
+      "url": "https://store.epicgames.com/ru/p/another-crabs-treasure-643c46",
+      "until": "2026-12-31"
+    }
+  ],
   "steam": [
     {
       "name": "Warhammer 40,000: Space Marine 2",
@@ -31,18 +37,18 @@
       "url": "https://store.steampowered.com/app/252490/"
     },
     {
-      "name": "ELDEN RING",
-      "discount": 35,
-      "final_rub": 2339,
-      "orig_rub": 3599,
-      "url": "https://store.steampowered.com/app/1245620/"
-    },
-    {
       "name": "Baldur's Gate 3",
       "discount": 35,
       "final_rub": 1299,
       "orig_rub": 1999,
       "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "name": "ELDEN RING",
+      "discount": 35,
+      "final_rub": 2339,
+      "orig_rub": 3599,
+      "url": "https://store.steampowered.com/app/1245620/"
     }
   ]
 }
