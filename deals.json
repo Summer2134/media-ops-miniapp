@@ -1,5 +1,5 @@
 {
-  "updated_msk": "01.01 22:47 МСК",
+  "updated_msk": "02.01 09:00 МСК",
   "epic": [],
   "steam": [
     {
@@ -17,11 +17,11 @@
       "url": "https://store.steampowered.com/app/1326470/"
     },
     {
-      "name": "Ready or Not",
-      "discount": 60,
-      "final_rub": 896,
-      "orig_rub": 2240,
-      "url": "https://store.steampowered.com/app/1144200/"
+      "name": "DayZ",
+      "discount": 55,
+      "final_rub": 1255,
+      "orig_rub": 2790,
+      "url": "https://store.steampowered.com/app/221100/"
     },
     {
       "name": "Rust",
